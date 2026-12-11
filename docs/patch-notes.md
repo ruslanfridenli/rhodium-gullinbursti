@@ -47,3 +47,4 @@
 - patch 48 — rhodium gullinbursti — julia stats cli
 - patch 49 — rhodium gullinbursti — julia stats cli
 - patch 56 — rhodium gullinbursti — julia stats cli
+- patch 61 — rhodium gullinbursti — julia stats cli
