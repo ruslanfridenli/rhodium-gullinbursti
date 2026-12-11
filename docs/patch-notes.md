@@ -64,3 +64,4 @@
 - patch 85 — rhodium gullinbursti — julia stats cli
 - patch 86 — rhodium gullinbursti — julia stats cli
 - patch 87 — rhodium gullinbursti — julia stats cli
+- patch 88 — rhodium gullinbursti — julia stats cli
