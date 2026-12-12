@@ -100,3 +100,4 @@
 - patch 4 — rhodium gullinbursti — julia stats cli
 - patch 5 — rhodium gullinbursti — julia stats cli
 - patch 6 — rhodium gullinbursti — julia stats cli
+- patch 7 — rhodium gullinbursti — julia stats cli
