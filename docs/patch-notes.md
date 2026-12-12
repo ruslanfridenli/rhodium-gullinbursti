@@ -203,3 +203,4 @@
 - patch 75 — rhodium gullinbursti — julia stats cli
 - patch 76 — rhodium gullinbursti — julia stats cli
 - patch 77 — rhodium gullinbursti — julia stats cli
+- patch 78 — rhodium gullinbursti — julia stats cli
