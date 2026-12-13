@@ -535,3 +535,4 @@
 - patch 251 — rhodium gullinbursti — julia stats cli
 - patch 252 — rhodium gullinbursti — julia stats cli
 - patch 253 — rhodium gullinbursti — julia stats cli
+- patch 254 — rhodium gullinbursti — julia stats cli
