@@ -1,6 +1,6 @@
-# rhodium gullinbursti — julia stats cli
+# Rhodium Gullinbursti — julia Stats Cli
 
-a dependency-free julia cli that computes count, sum, mean, min and max — with readable source, run instructions and sample output, presented as a polished static report.
+A dependency-free julia CLI that computes count, sum, mean, min and max — with readable source, run instructions and sample output, presented as a polished static report.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ a dependency-free julia cli that computes count, sum, mean, min and max — with
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%20report%20%2B%20julia%20(cli%20source)-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[live demo](https://ruslanfridenli.github.io/rhodium-gullinbursti/)** · **[deutsch ↓](#-deutsch)**
+**[Live Demo](https://ruslanfridenli.github.io/rhodium-gullinbursti/)** · **[Deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## screenshots
+## Screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ a dependency-free julia cli that computes count, sum, mean, min and max — with
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## features
+## Features
 
-- written in julia
+- Written in julia
 - zero dependencies, single file
 - deterministic sample output
 - run instructions for julia stats.jl
 - polished static documentation page
-- english/german interface
+- English/German interface
 
-## local development
+## Local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/rhodium-gullinbursti.git
@@ -40,26 +40,26 @@ cd rhodium-gullinbursti
 npx serve .
 ```
 
-no build step, no dependencies — pure static site.
+No build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 deutsch
+## 🇩🇪 Deutsch
 
-### rhodium gullinbursti — julia stats cli
+### Rhodium Gullinbursti — julia Stats Cli
 
-ein abhängigkeitsfreies julia-cli, das count, sum, mean, min und max berechnet — mit lesbarem quelltext, ausführungsanleitung und beispiel-ausgabe als polierte statische doku.
+Ein abhängigkeitsfreies julia-CLI, das count, sum, mean, min und max berechnet — mit lesbarem Quelltext, Ausführungsanleitung und Beispiel-Ausgabe als polierte statische Doku.
 
-### funktionen
+### Funktionen
 
-- geschrieben in julia
+- Geschrieben in julia
 - keine abhängigkeiten, eine datei
 - deterministische beispiel-ausgabe
 - ausführungsanleitung: julia stats.jl
 - polierte statische dokumentationsseite
-- englische/deutsche oberfläche
+- Englische/deutsche Oberfläche
 
-### lokale entwicklung
+### Lokale Entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/rhodium-gullinbursti.git
@@ -67,14 +67,18 @@ cd rhodium-gullinbursti
 npx serve .
 ```
 
-reine statische seite — kein build-schritt, keine abhängigkeiten.
+Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
 
 ---
 
-## ☕ support / unterstützen
+## ☕ Support / Unterstützen
 
-- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
+Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
+
+- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
+- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
+- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
 
 ---
 
-made with care. feedback welcome via issues.
+Made with care. Feedback welcome via issues.
