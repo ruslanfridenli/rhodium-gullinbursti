@@ -823,3 +823,4 @@
 - patch 48 — rhodium gullinbursti — julia stats cli
 - patch 49 — rhodium gullinbursti — julia stats cli
 - patch 50 — rhodium gullinbursti — julia stats cli
+- patch 54 — rhodium gullinbursti — julia stats cli
