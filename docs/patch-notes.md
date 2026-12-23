@@ -986,3 +986,4 @@
 - patch 92 — rhodium gullinbursti — julia stats cli
 - patch 93 — rhodium gullinbursti — julia stats cli
 - patch 94 — rhodium gullinbursti — julia stats cli
+- patch 95 — rhodium gullinbursti — julia stats cli
